@@ -1,0 +1,10 @@
+# Local Muse account sessions, tokens, cookies, and caches (never commit)
+profiles/
+
+# Personal account avatars (keep generic app.ico tracked)
+avatars/*
+!avatars/app.ico
+
+__pycache__/
+*.pyc
+*.pyo
